@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M Vishal Kumar – CSE AIML Student & Developer</title>
+  <meta name="description" content="Personal portfolio and resume of M Vishal Kumar – Computer Science Engineering (AIML) student at REVA University, Bengaluru. Skilled in Python and C programming." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated background particles -->
+  <div class="bg-particles" aria-hidden="true">
+    <div class="particle p1"></div>
+    <div class="particle p2"></div>
+    <div class="particle p3"></div>
+    <div class="particle p4"></div>
+    <div class="particle p5"></div>
+  </div>
+
+  <!-- Grid overlay -->
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Go to top">
+        <span class="logo-bracket">&lt;</span>MVK<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#about" id="nav-about">About</a></li>
+        <li><a href="#education" id="nav-education">Education</a></li>
+        <li><a href="#skills" id="nav-skills">Skills</a></li>
+        <li><a href="#strengths" id="nav-strengths">Strengths</a></li>
+        <li><a href="#contact" id="nav-contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <ul role="list">
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#education" class="mobile-link">Education</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#strengths" class="mobile-link">Strengths</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero" aria-label="Introduction">
+      <div class="hero-content">
+        <div class="hero-badge reveal-up">
+          <span class="badge-dot"></span>
+          Available for Internships
+        </div>
+        <h1 class="hero-title reveal-up delay-1">
+          <span class="title-greeting">Hi, I'm</span>
+          <span class="title-name">M Vishal Kumar</span>
+        </h1>
+        <p class="hero-subtitle reveal-up delay-2">
+          <span class="typed-text" id="typed-text"></span><span class="cursor-blink">|</span>
+        </p>
+        <p class="hero-desc reveal-up delay-3">
+          Motivated CSE (AIML) student at <span class="highlight">REVA University</span>, Bengaluru.
+          Passionate about Python, C programming, and building innovative software solutions.
+        </p>
+        <div class="hero-actions reveal-up delay-4">
+          <a href="#contact" class="btn-primary" id="hero-contact-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+            Get in Touch
+          </a>
+          <a href="https://github.com/vishalkumarm2007-ux" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="hero-github-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            GitHub Profile
+          </a>
+        </div>
+        <div class="hero-stats reveal-up delay-5">
+          <div class="stat-item">
+            <span class="stat-value">8.0</span>
+            <span class="stat-label">CGPA</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value">2nd</span>
+            <span class="stat-label">Semester</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat-item">
+            <span class="stat-value">CSE</span>
+            <span class="stat-label">AIML</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual reveal-right delay-2" aria-hidden="true">
+        <div class="code-card">
+          <div class="code-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="file-name">vishal.py</span>
+          </div>
+          <pre class="code-body"><code><span class="code-comment"># M Vishal Kumar</span>
+<span class="code-keyword">class</span> <span class="code-class">Developer</span>:
+    <span class="code-keyword">def</span> <span class="code-fn">__init__</span>(self):
+        self.name = <span class="code-str">"M Vishal Kumar"</span>
+        self.university = <span class="code-str">"REVA University"</span>
+        self.degree = <span class="code-str">"CSE AIML"</span>
+        self.cgpa = <span class="code-num">8.0</span>
+        self.skills = [
+            <span class="code-str">"Python"</span>,
+            <span class="code-str">"C Programming"</span>,
+            <span class="code-str">"Problem Solving"</span>,
+            <span class="code-str">"Data Structures"</span>,
+        ]
+
+    <span class="code-keyword">def</span> <span class="code-fn">passion</span>(self):
+        <span class="code-keyword">return</span> <span class="code-str">"Building the future 🚀"</span>
+
+me = <span class="code-class">Developer</span>()
+<span class="code-fn">print</span>(me.passion())</code></pre>
+          <div class="code-output">
+            <span class="output-prompt">▶</span> Building the future 🚀
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-label reveal-up">About Me</div>
+        <h2 class="section-title reveal-up delay-1" id="about-heading">Professional Summary</h2>
+        <div class="about-grid">
+          <div class="about-text reveal-up delay-2">
+            <p class="about-para">
+              I'm a <strong>Motivated Computer Science Engineering student</strong> at REVA University with a strong interest in programming and software development. Skilled in <span class="highlight">Python</span> and <span class="highlight">C</span> with a willingness to learn new technologies and contribute effectively to projects.
+            </p>
+            <p class="about-para">
+              Currently in my 2nd Semester, I'm focused on building a solid foundation in algorithms, data structures, and AI/ML concepts — aiming to become an impactful software developer.
+            </p>
+          </div>
+          <div class="about-cards reveal-up delay-3">
+            <div class="info-card" id="info-location">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div class="info-content">
+                <span class="info-label">Location</span>
+                <span class="info-value">Bengaluru, India</span>
+              </div>
+            </div>
+            <div class="info-card" id="info-email">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+              </div>
+              <div class="info-content">
+                <span class="info-label">Email</span>
+                <a href="mailto:vishalkumarm2007@gmail.com" class="info-value info-link">vishalkumarm2007@gmail.com</a>
+              </div>
+            </div>
+            <div class="info-card" id="info-phone">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div class="info-content">
+                <span class="info-label">Phone</span>
+                <a href="tel:9618516542" class="info-value info-link">9618516542</a>
+              </div>
+            </div>
+            <div class="info-card" id="info-github">
+              <div class="info-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </div>
+              <div class="info-content">
+                <span class="info-label">GitHub</span>
+                <a href="https://github.com/vishalkumarm2007-ux" target="_blank" rel="noopener noreferrer" class="info-value info-link">vishalkumarm2007-ux</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section edu-section" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="section-label reveal-up">Academic Journey</div>
+        <h2 class="section-title reveal-up delay-1" id="edu-heading">Education</h2>
+        <div class="timeline reveal-up delay-2">
+          <div class="timeline-item" id="edu-reva">
+            <div class="timeline-dot"></div>
+            <div class="timeline-connector" aria-hidden="true"></div>
+            <div class="timeline-card glass-card">
+              <div class="timeline-header">
+                <div class="edu-logo" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                </div>
+                <div>
+                  <h3 class="edu-institution">REVA University, Bengaluru</h3>
+                  <p class="edu-degree">B.Tech in Computer Science Engineering (CSE AIML)</p>
+                </div>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-tag" id="edu-semester-tag">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  2nd Semester
+                </span>
+                <span class="edu-tag cgpa-tag" id="edu-cgpa-tag">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  CGPA: 8.0
+                </span>
+              </div>
+              <div class="cgpa-bar-wrap" aria-label="CGPA progress: 8.0 out of 10">
+                <div class="cgpa-bar-label">
+                  <span>Academic Performance</span>
+                  <span class="cgpa-val">8.0 / 10</span>
+                </div>
+                <div class="cgpa-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                  <div class="cgpa-bar-fill" data-width="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-label reveal-up">Technical Arsenal</div>
+        <h2 class="section-title reveal-up delay-1" id="skills-heading">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal-up delay-1" id="skill-python">
+            <div class="skill-icon python-icon" aria-hidden="true">
+              <svg viewBox="0 0 128 128" width="40" height="40"><path fill="#3776AB" d="M63.391 1.988c-4.222.02-8.252.379-11.8 1.007-10.45 1.846-12.346 5.71-12.346 12.837v9.411h24.693v3.137H29.977c-7.176 0-13.46 4.313-15.426 12.521-2.268 9.405-2.368 15.275 0 25.096 1.755 7.311 5.947 12.519 13.124 12.519h8.491V67.234c0-8.151 7.051-15.34 15.426-15.34h24.665c6.866 0 12.346-5.654 12.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zm-13.354 7.569c2.55 0 4.634 2.117 4.634 4.721 0 2.593-2.083 4.69-4.634 4.69-2.56 0-4.633-2.097-4.633-4.69-.001-2.604 2.073-4.721 4.633-4.721z"/><path fill="#FFD43B" d="M91.682 28.38v10.966c0 8.5-7.208 15.655-15.426 15.655H51.591c-6.756 0-12.346 5.783-12.346 12.549v23.515c0 6.691 5.818 10.628 12.346 12.547 7.816 2.297 15.312 2.713 24.665 0 6.216-1.801 12.346-5.423 12.346-12.547v-9.412H63.938v-3.138h37.012c7.176 0 9.852-5.005 12.348-12.519 2.578-7.735 2.467-15.174 0-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809 87.927c2.561 0 4.634 2.097 4.634 4.692 0 2.602-2.074 4.719-4.634 4.719-2.55 0-4.633-2.117-4.633-4.719 0-2.595 2.083-4.692 4.633-4.692z"/></svg>
+            </div>
+            <h3 class="skill-name">Python</h3>
+            <p class="skill-desc">Core language for scripting, automation, and algorithmic problem solving.</p>
+            <div class="skill-level" aria-label="Proficiency: Intermediate">
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+              <span class="skill-pct">75%</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal-up delay-2" id="skill-c">
+            <div class="skill-icon c-icon" aria-hidden="true">
+              <svg viewBox="0 0 128 128" width="40" height="40"><path fill="#659AD3" d="M115.4 30.7L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.4 1 3.5l106.8-62c-.6-1.2-1.5-2.1-2.4-2.7z"/><path fill="#03599C" d="M10.7 95.3c.5.8 1.2 1.5 1.9 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c0-.9-.1-1.9-.6-2.8l-106.6 62z"/><path fill="#fff" d="M85.3 76.1C81.1 83.5 73.1 88.5 64 88.5c-13.5 0-24.5-11-24.5-24.5s11-24.5 24.5-24.5c9.1 0 17.1 5 21.3 12.5l13-7.5c-6.8-11.9-19.6-20-34.3-20-21.8 0-39.5 17.7-39.5 39.5s17.7 39.5 39.5 39.5c14.6 0 27.4-8 34.2-19.8l-12.9-7.6z"/></svg>
+            </div>
+            <h3 class="skill-name">C Programming</h3>
+            <p class="skill-desc">Foundational systems programming, memory management, and low-level logic.</p>
+            <div class="skill-level" aria-label="Proficiency: Intermediate">
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+              <span class="skill-pct">70%</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal-up delay-3" id="skill-ps">
+            <div class="skill-icon ps-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <h3 class="skill-name">Problem Solving</h3>
+            <p class="skill-desc">Analytical approach to breaking down complex problems into logical steps.</p>
+            <div class="skill-level" aria-label="Proficiency: Strong">
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+              <span class="skill-pct">80%</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal-up delay-4" id="skill-ds">
+            <div class="skill-icon ds-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 class="skill-name">Data Structures</h3>
+            <p class="skill-desc">Arrays, linked lists, stacks, queues — building blocks of efficient programs.</p>
+            <div class="skill-level" aria-label="Proficiency: Basic to Intermediate">
+              <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+              <span class="skill-pct">65%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strengths Section -->
+    <section id="strengths" class="section strengths-section" aria-labelledby="strengths-heading">
+      <div class="container">
+        <div class="section-label reveal-up">What I Bring</div>
+        <h2 class="section-title reveal-up delay-1" id="strengths-heading">Strengths</h2>
+        <div class="strengths-grid">
+          <div class="strength-card reveal-up delay-1" id="strength-learner">
+            <div class="strength-glow" aria-hidden="true"></div>
+            <div class="strength-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3 class="strength-title">Quick Learner & Adaptable</h3>
+            <p class="strength-desc">Rapidly pick up new technologies and adapt to changing project requirements with enthusiasm.</p>
+          </div>
+          <div class="strength-card reveal-up delay-2" id="strength-analytical">
+            <div class="strength-glow" aria-hidden="true"></div>
+            <div class="strength-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3 class="strength-title">Strong Analytical Thinking</h3>
+            <p class="strength-desc">Dissect complex problems logically and find efficient, elegant solutions through structured reasoning.</p>
+          </div>
+          <div class="strength-card reveal-up delay-3" id="strength-team">
+            <div class="strength-glow" aria-hidden="true"></div>
+            <div class="strength-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="strength-title">Team Collaboration</h3>
+            <p class="strength-desc">Effective communicator who thrives in collaborative environments and contributes to team success.</p>
+          </div>
+          <div class="strength-card reveal-up delay-4" id="strength-passion">
+            <div class="strength-glow" aria-hidden="true"></div>
+            <div class="strength-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <h3 class="strength-title">Passionate About Technology</h3>
+            <p class="strength-desc">Deep passion for coding and tech drives continuous self-improvement and love for innovation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-label reveal-up">Let's Connect</div>
+        <h2 class="section-title reveal-up delay-1" id="contact-heading">Get In Touch</h2>
+        <p class="contact-sub reveal-up delay-2">I'm open to internship opportunities, collaborations, or just a friendly chat about tech!</p>
+        <div class="contact-cards reveal-up delay-3">
+          <a href="mailto:vishalkumarm2007@gmail.com" class="contact-card" id="contact-email-card">
+            <div class="contact-card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,12 2,6"/></svg>
+            </div>
+            <div class="contact-card-text">
+              <span class="contact-card-label">Email</span>
+              <span class="contact-card-value">vishalkumarm2007@gmail.com</span>
+            </div>
+            <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="tel:9618516542" class="contact-card" id="contact-phone-card">
+            <div class="contact-card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-card-text">
+              <span class="contact-card-label">Phone</span>
+              <span class="contact-card-value">+91 96185 16542</span>
+            </div>
+            <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="https://github.com/vishalkumarm2007-ux" target="_blank" rel="noopener noreferrer" class="contact-card" id="contact-github-card">
+            <div class="contact-card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </div>
+            <div class="contact-card-text">
+              <span class="contact-card-label">GitHub</span>
+              <span class="contact-card-value">github.com/vishalkumarm2007-ux</span>
+            </div>
+            <svg class="contact-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="footer-copy">
+        &copy; 2025 M Vishal Kumar &mdash; Built with <span class="heart" aria-hidden="true">♥</span> in Bengaluru
+      </p>
+      <p class="footer-decl">
+        I hereby declare that the information provided above is true to the best of my knowledge.
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
