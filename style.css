@@ -449,6 +449,61 @@ img, svg { display: block; }
   box-shadow: 0 0 12px rgba(99,179,237,0.5);
 }
 
+/* ===== PROJECTS SECTION ===== */
+.projects-section {
+  background: linear-gradient(180deg, transparent, rgba(14,21,32,0.35) 50%, transparent);
+}
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.project-card {
+  position: relative;
+  padding: 28px;
+  min-height: 220px;
+}
+.project-card h3 { margin: 18px 0 10px; font-size: 1.05rem; }
+.project-card p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin-bottom: 18px;
+}
+.project-number {
+  font-family: var(--font-mono);
+  color: var(--accent-1);
+  font-size: 0.78rem;
+}
+.project-tech,
+.language-list span {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-glass);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.languages {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+.languages-label {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+.language-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 /* ===== SKILLS SECTION ===== */
 .skills-section { background: linear-gradient(180deg, transparent, rgba(14,21,32,0.4) 50%, transparent); }
 .skills-grid {
